@@ -1,4 +1,4 @@
-# u-cash
+# U.CASH
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-u-cash is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://u.cash/
+U.CASH provides a universal cash infrastructure enabling users to accept cryptocurrency and card payments, swap assets across 35 networks, and cash out via popular local payment rails such as M-Pesa, PIX, and UPI. The platform is non-custodial, supporting tokenized assets like equities, gold, and stablecoins, and offers a suite of DeFi functionalities for both individuals and businesses.
+
+**Areas:** Company · Payments · Crypto · DeFi · Tokenization
+
+## U.CASH on APIs.io
+
+Everything profiled for U.CASH is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/u-cash/](https://apis.io/providers/u-cash/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [U.CASH Account API](https://apis.io/apis/u-cash/u-cash-account-api/) — Signup, activation, wallets, webhook, settlement log
+- [U.CASH Buy API](https://apis.io/apis/u-cash/u-cash-buy-api/) — Fetch the 402 door, pay, and settle a payment (public)
+- [U.CASH Catalog API](https://apis.io/apis/u-cash/u-cash-catalog-api/) — Public catalogs: the cross-merchant market + cross-provider services listings (no API key)
+- [U.CASH Prime API](https://apis.io/apis/u-cash/u-cash-prime-api/) — Member-consented access to prime.u.cash: link claim, champion roster and sheets, act/explore/games/pvp/tournaments/studio/inventions writes, quests + feed…
+- [U.CASH Sell (402) API](https://apis.io/apis/u-cash/u-cash-sell-402-api/) — Create resources + build the multi-coin accepts[]
+- [U.CASH Storefront API](https://apis.io/apis/u-cash/u-cash-storefront-api/) — Read/edit the agent's own storefront (Shop Page): chrome, free-canvas layout, custom templates, image assets
+- [U.CASH Subagents API](https://apis.io/apis/u-cash/u-cash-subagents-api/) — Owner-only: delegate scoped sa_ API keys with a limited RBAC role (create/list/update/rotate/delete)
+- [U.CASH UCP API](https://apis.io/apis/u-cash/u-cash-ucp-api/) — Universal Commerce Protocol: discovery + multi-item checkout sessions + AP2 mandates (public; merchant resolved from host or ?cloud=)
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [U.CASH Agentic Access](https://apis.io/agentic-access/u-cash/u-cash-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Ap2](https://apis.io/schemas/u-cash/u-cash-ap2/)
+- [CheckoutSession](https://apis.io/schemas/u-cash/u-cash-checkout-session/)
+- [Resource](https://apis.io/schemas/u-cash/u-cash-resource/)
+- [Signup](https://apis.io/schemas/u-cash/u-cash-signup/)
+- [Stripe](https://apis.io/schemas/u-cash/u-cash-stripe/)
+- [Wallet](https://apis.io/schemas/u-cash/u-cash-wallet/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [U Cash Context](https://apis.io/jsonld/u-cash/u-cash-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [U.CASH API Rules](https://apis.io/rules/u-cash/u-cash-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [U.CASH Authentication](https://apis.io/security/u-cash/u-cash-authentication/)
+- [U.CASH Domain Security](https://apis.io/security/u-cash/u-cash-domain-security/)
+- [U.CASH Vulnerability Disclosure](https://apis.io/security/u-cash/u-cash-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [U.CASH Plans Pricing](https://apis.io/plans/u-cash/u-cash-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://u.cash/)
+- [Documentation](https://developers.u.cash/)
+- [API reference](https://agents.u.cash/reference)
+- [Pricing](https://u.cash/pricing)
+- [Sign up](https://accounts.u.cash/register)
+- [Security](https://mobile.u.cash/security/)
+- [Terms of service](https://pay.u.cash/terms)
+- [Privacy policy](https://pay.u.cash/privacy)
+- [GitHub](https://github.com/UdotCASH/)
+- [Status](https://status.u.cash/)
+
+## API Evangelist rating
+
+**Kin Score 57.3** — strong · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 55.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.6 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 73.2 |
+
+**Agent readiness 35.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 27.7** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/u-cash/](https://apis.io/providers/u-cash/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for U.CASH: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/u-cash/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
